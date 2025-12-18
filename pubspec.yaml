@@ -1,0 +1,35 @@
+name: to_do
+description: "Kelola apa yang perlu dilakukan tepat dengan to-do"
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: "^0.14.4"
+
+flutter_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/logo-white-bg.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/fonts/
+
+  fonts:
+    - family: Nexa
+      fonts:
+        - asset: assets/fonts/Nexa-ExtraLight.ttf
+        - asset: assets/fonts/Nexa-Heavy.ttf
+          weight: 700
