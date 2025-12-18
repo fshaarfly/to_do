@@ -33,14 +33,8 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      backgroundColor: const Color(0xFFFFFFFF),
       body: Container(
-        decoration: const BoxDecoration(
-          gradient: LinearGradient(
-            colors: [Color(0xff03396c), Color(0xff0054FF)],
-            begin: Alignment.topLeft,
-            end: Alignment.bottomRight,
-          ),
-        ),
         child: SafeArea(
           child: Column(
             children: [
@@ -76,19 +70,15 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
           Container(
             width: 150,
             height: 150,
-            decoration: BoxDecoration(
-              color: Colors.white.withOpacity(0.2),
-              shape: BoxShape.circle,
-            ),
-            child: Icon(data.icon, size: 80, color: Colors.white),
+            child: Icon(data.icon, size: 120, color: const Color(0xFF003298)),
           ),
           const SizedBox(height: 48),
           Text(
             data.title,
             style: const TextStyle(
-              color: Colors.white,
+              color: Color(0xFFF003298),
               fontSize: 28,
-              fontWeight: FontWeight.bold,
+              fontWeight: FontWeight.w900,
             ),
             textAlign: TextAlign.center,
           ),
@@ -96,9 +86,10 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
           Text(
             data.description,
             style: const TextStyle(
-              color: Colors.white70,
+              color: Color(0xFF003298),
               fontSize: 16,
               height: 1.5,
+              fontWeight: FontWeight.w400,
             ),
             textAlign: TextAlign.center,
           ),
@@ -118,8 +109,8 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
           height: 8,
           decoration: BoxDecoration(
             color: _currentPage == index
-                ? Colors.white
-                : Colors.white.withOpacity(0.4),
+                ? const Color(0xFFF003298)
+                : Color(0xFFF003298).withOpacity(0.4),
             borderRadius: BorderRadius.circular(4),
           ),
         ),
@@ -142,7 +133,11 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
               },
               child: const Text(
                 'Back',
-                style: TextStyle(color: Colors.white70, fontSize: 16),
+                style: TextStyle(
+                  color: Color(0xFF003298),
+                  fontSize: 16,
+                  fontWeight: FontWeight.w900,
+                ),
               ),
             ),
           const Spacer(),
@@ -162,7 +157,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
             },
             style: ElevatedButton.styleFrom(
               backgroundColor: Colors.white,
-              foregroundColor: const Color(0xff0054FF),
+              foregroundColor: const Color(0xFFF003298),
               padding: const EdgeInsets.symmetric(horizontal: 32, vertical: 12),
               shape: RoundedRectangleBorder(
                 borderRadius: BorderRadius.circular(30),
@@ -170,7 +165,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
             ),
             child: Text(
               _currentPage == _pages.length - 1 ? 'Get Started' : 'Next',
-              style: const TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
+              style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w900),
             ),
           ),
         ],
