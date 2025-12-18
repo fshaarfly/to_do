@@ -22,7 +22,7 @@ class ProfileScreen extends StatelessWidget {
       padding: const EdgeInsets.all(24),
       decoration: const BoxDecoration(
         gradient: LinearGradient(
-          colors: [Color(0xff03396c), Color(0xff0054FF)],
+          colors: [Color(0xff003298), Color(0xff0054FF)],
           begin: Alignment.topLeft,
           end: Alignment.bottomRight,
         ),
@@ -105,7 +105,7 @@ class ProfileScreen extends StatelessWidget {
               style: const TextStyle(
                 fontSize: 24,
                 fontWeight: FontWeight.bold,
-                color: Color(0xff03396c),
+                color: Color(0xff003298),
               ),
             ),
             Text(
@@ -156,7 +156,7 @@ class ProfileScreen extends StatelessWidget {
         title: Text(
           title,
           style: TextStyle(
-            color: isRed ? Colors.red : const Color(0xff03396c),
+            color: isRed ? Colors.red : const Color(0xff003298),
             fontWeight: FontWeight.w600,
           ),
         ),

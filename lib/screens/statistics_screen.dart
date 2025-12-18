@@ -19,7 +19,7 @@ class StatisticsScreen extends StatelessWidget {
                   style: TextStyle(
                     fontSize: 32,
                     fontWeight: FontWeight.bold,
-                    color: Color(0xff03396c),
+                    color: Color(0xff003298),
                   ),
                 ),
                 const SizedBox(height: 24),
@@ -95,7 +95,7 @@ class StatisticsScreen extends StatelessWidget {
                 style: const TextStyle(
                   fontSize: 28,
                   fontWeight: FontWeight.bold,
-                  color: Color(0xff03396c),
+                  color: Color(0xff003298),
                 ),
               ),
             ],
@@ -127,7 +127,7 @@ class StatisticsScreen extends StatelessWidget {
             style: TextStyle(
               fontSize: 18,
               fontWeight: FontWeight.bold,
-              color: Color(0xff03396c),
+              color: Color(0xff003298),
             ),
           ),
           const SizedBox(height: 20),
@@ -157,7 +157,7 @@ class StatisticsScreen extends StatelessWidget {
           height: percentage * 1.5,
           decoration: BoxDecoration(
             gradient: const LinearGradient(
-              colors: [Color(0xff03396c), Color(0xff0054FF)],
+              colors: [Color(0xff003298), Color(0xff0054FF)],
               begin: Alignment.topCenter,
               end: Alignment.bottomCenter,
             ),

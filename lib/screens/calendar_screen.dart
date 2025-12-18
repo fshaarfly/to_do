@@ -18,7 +18,7 @@ class CalendarScreen extends StatelessWidget {
                 style: TextStyle(
                   fontSize: 32,
                   fontWeight: FontWeight.bold,
-                  color: Color(0xff03396c),
+                  color: Color(0xff003298),
                 ),
               ),
               const SizedBox(height: 24),
@@ -29,7 +29,7 @@ class CalendarScreen extends StatelessWidget {
                 style: TextStyle(
                   fontSize: 20,
                   fontWeight: FontWeight.bold,
-                  color: Color(0xff03396c),
+                  color: Color(0xff003298),
                 ),
               ),
               const SizedBox(height: 16),
@@ -65,7 +65,7 @@ class CalendarScreen extends StatelessWidget {
                 style: TextStyle(
                   fontSize: 18,
                   fontWeight: FontWeight.bold,
-                  color: Color(0xff03396c),
+                  color: Color(0xff003298),
                 ),
               ),
               Row(
@@ -104,7 +104,7 @@ class CalendarScreen extends StatelessWidget {
                 decoration: BoxDecoration(
                   gradient: isToday
                       ? const LinearGradient(
-                          colors: [Color(0xff03396c), Color(0xff0054FF)],
+                          colors: [Color(0xff003298), Color(0xff0054FF)],
                         )
                       : null,
                   color: isToday ? null : Colors.transparent,
@@ -114,7 +114,7 @@ class CalendarScreen extends StatelessWidget {
                   child: Text(
                     '${index + 1}',
                     style: TextStyle(
-                      color: isToday ? Colors.white : const Color(0xff03396c),
+                      color: isToday ? Colors.white : const Color(0xff003298),
                       fontWeight: isToday ? FontWeight.bold : FontWeight.normal,
                     ),
                   ),
@@ -159,7 +159,7 @@ class CalendarScreen extends StatelessWidget {
             height: 48,
             decoration: BoxDecoration(
               gradient: const LinearGradient(
-                colors: [Color(0xff03396c), Color(0xff0054FF)],
+                colors: [Color(0xff003298), Color(0xff0054FF)],
               ),
               borderRadius: BorderRadius.circular(12),
             ),
@@ -174,7 +174,7 @@ class CalendarScreen extends StatelessWidget {
                   title,
                   style: const TextStyle(
                     fontWeight: FontWeight.bold,
-                    color: Color(0xff03396c),
+                    color: Color(0xff003298),
                     fontSize: 16,
                   ),
                 ),

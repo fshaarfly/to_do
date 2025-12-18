@@ -1,8 +1,5 @@
 import 'package:flutter/material.dart';
 import 'screens/splash_screen.dart';
-import 'screens/onboarding_screen.dart';
-import 'screens/login_screen.dart';
-import 'screens/register_screen.dart';
 import 'screens/home_screen.dart';
 import 'screens/statistics_screen.dart';
 import 'screens/add_task_screen.dart';
@@ -22,7 +19,7 @@ class ToDoApp extends StatelessWidget {
       title: 'To Do',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
-        primaryColor: const Color(0xff03396c),
+        primaryColor: const Color(0xff003298),
         fontFamily: 'Nexa',
         scaffoldBackgroundColor: const Color(0xfff5f7fa),
       ),
@@ -70,11 +67,11 @@ class _MainScreenState extends State<MainScreen> {
             child: Row(
               mainAxisAlignment: MainAxisAlignment.spaceAround,
               children: [
-                _buildNavItem(0, Icons.home_rounded, 'Home'),
-                _buildNavItem(1, Icons.bar_chart_rounded, 'Stats'),
+                _buildNavItem(0, Icons.home_rounded),
+                _buildNavItem(1, Icons.bar_chart_rounded),
                 _buildAddButton(),
-                _buildNavItem(3, Icons.calendar_today_rounded, 'Calendar'),
-                _buildNavItem(4, Icons.person_rounded, 'Me'),
+                _buildNavItem(3, Icons.calendar_month),
+                _buildNavItem(4, Icons.person_rounded),
               ],
             ),
           ),
@@ -83,7 +80,7 @@ class _MainScreenState extends State<MainScreen> {
     );
   }
 
-  Widget _buildNavItem(int index, IconData icon, String label) {
+  Widget _buildNavItem(int index, IconData icon) {
     final isSelected = _selectedIndex == index;
     return InkWell(
       onTap: () => setState(() => _selectedIndex = index),
@@ -94,17 +91,8 @@ class _MainScreenState extends State<MainScreen> {
           children: [
             Icon(
               icon,
-              color: isSelected ? const Color(0xff0054FF) : Colors.grey,
+              color: isSelected ? const Color(0xff003298) : Colors.grey,
               size: 26,
-            ),
-            const SizedBox(height: 4),
-            Text(
-              label,
-              style: TextStyle(
-                color: isSelected ? const Color(0xff0054FF) : Colors.grey,
-                fontSize: 11,
-                fontWeight: isSelected ? FontWeight.bold : FontWeight.normal,
-              ),
             ),
           ],
         ),
@@ -120,7 +108,7 @@ class _MainScreenState extends State<MainScreen> {
         height: 56,
         decoration: BoxDecoration(
           gradient: const LinearGradient(
-            colors: [Color(0xff03396c), Color(0xff0054FF)],
+            colors: [Color(0xff003298), Color(0xff0054FF)],
             begin: Alignment.topLeft,
             end: Alignment.bottomRight,
           ),

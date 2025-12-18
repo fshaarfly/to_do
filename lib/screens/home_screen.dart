@@ -77,14 +77,18 @@ class _HomeScreenState extends State<HomeScreen> {
                 children: [
                   Text(
                     'Hello,',
-                    style: TextStyle(fontSize: 16, color: Colors.grey),
+                    style: TextStyle(
+                      fontSize: 16,
+                      color: Colors.grey,
+                      fontWeight: FontWeight.w700,
+                    ),
                   ),
                   Text(
                     'John Adams',
                     style: TextStyle(
                       fontSize: 28,
-                      fontWeight: FontWeight.bold,
-                      color: Color(0xff03396c),
+                      fontWeight: FontWeight.w900,
+                      color: Color(0xff003298),
                     ),
                   ),
                 ],
@@ -94,7 +98,7 @@ class _HomeScreenState extends State<HomeScreen> {
                 height: 50,
                 decoration: BoxDecoration(
                   gradient: const LinearGradient(
-                    colors: [Color(0xff03396c), Color(0xff0054FF)],
+                    colors: [Color(0xff003298), Color(0xff0054FF)],
                   ),
                   borderRadius: BorderRadius.circular(15),
                 ),
@@ -118,7 +122,7 @@ class _HomeScreenState extends State<HomeScreen> {
       padding: const EdgeInsets.all(20),
       decoration: BoxDecoration(
         gradient: const LinearGradient(
-          colors: [Color(0xff03396c), Color(0xff0054FF)],
+          colors: [Color(0xff003298), Color(0xff0054FF)],
           begin: Alignment.topLeft,
           end: Alignment.bottomRight,
         ),
@@ -139,7 +143,11 @@ class _HomeScreenState extends State<HomeScreen> {
             children: [
               const Text(
                 'Today\'s Progress',
-                style: TextStyle(color: Colors.white70, fontSize: 14),
+                style: TextStyle(
+                  color: Colors.white70,
+                  fontSize: 14,
+                  fontWeight: FontWeight.w700,
+                ),
               ),
               Container(
                 padding: const EdgeInsets.symmetric(
@@ -154,7 +162,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   '${(progress * 100).toInt()}%',
                   style: const TextStyle(
                     color: Colors.white,
-                    fontWeight: FontWeight.bold,
+                    fontWeight: FontWeight.w900,
                   ),
                 ),
               ),
@@ -166,7 +174,7 @@ class _HomeScreenState extends State<HomeScreen> {
             style: const TextStyle(
               color: Colors.white,
               fontSize: 24,
-              fontWeight: FontWeight.bold,
+              fontWeight: FontWeight.w900,
             ),
           ),
           const SizedBox(height: 16),
@@ -197,8 +205,8 @@ class _HomeScreenState extends State<HomeScreen> {
                 'Today\'s Tasks',
                 style: TextStyle(
                   fontSize: 20,
-                  fontWeight: FontWeight.bold,
-                  color: Color(0xff03396c),
+                  fontWeight: FontWeight.w900,
+                  color: Color(0xff003298),
                 ),
               ),
             ),

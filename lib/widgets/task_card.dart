@@ -48,8 +48,8 @@ class TaskCard extends StatelessWidget {
         title: Text(
           task.title,
           style: TextStyle(
-            fontWeight: FontWeight.w600,
-            color: const Color(0xff03396c),
+            fontWeight: FontWeight.w900,
+            color: const Color(0xff003298),
             decoration: task.isCompleted ? TextDecoration.lineThrough : null,
           ),
         ),
@@ -59,7 +59,11 @@ class TaskCard extends StatelessWidget {
             const SizedBox(width: 4),
             Text(
               task.time,
-              style: TextStyle(color: Colors.grey[600], fontSize: 12),
+              style: TextStyle(
+                color: Colors.grey[600],
+                fontSize: 12,
+                fontWeight: FontWeight.w700,
+              ),
             ),
             const SizedBox(width: 12),
             Container(
@@ -73,7 +77,7 @@ class TaskCard extends StatelessWidget {
                 style: TextStyle(
                   color: _getCategoryColor(task.category),
                   fontSize: 10,
-                  fontWeight: FontWeight.bold,
+                  fontWeight: FontWeight.w900,
                 ),
               ),
             ),
@@ -91,7 +95,7 @@ class TaskCard extends StatelessWidget {
   Color _getCategoryColor(String category) {
     switch (category) {
       case 'Work':
-        return const Color(0xff0054FF);
+        return const Color(0xFFF003298);
       case 'Personal':
         return Colors.purple;
       case 'Health':

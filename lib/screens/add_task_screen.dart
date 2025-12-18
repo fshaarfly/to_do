@@ -28,7 +28,7 @@ class _AddTaskScreenState extends State<AddTaskScreen> {
                 style: TextStyle(
                   fontSize: 32,
                   fontWeight: FontWeight.bold,
-                  color: Color(0xff03396c),
+                  color: Color(0xff003298),
                 ),
               ),
               const SizedBox(height: 32),
@@ -182,7 +182,7 @@ class _AddTaskScreenState extends State<AddTaskScreen> {
       height: 56,
       decoration: BoxDecoration(
         gradient: const LinearGradient(
-          colors: [Color(0xff03396c), Color(0xff0054FF)],
+          colors: [Color(0xff003298), Color(0xff0054FF)],
         ),
         borderRadius: BorderRadius.circular(15),
         boxShadow: [

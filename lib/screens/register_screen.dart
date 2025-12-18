@@ -24,7 +24,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
         backgroundColor: Colors.transparent,
         elevation: 0,
         leading: IconButton(
-          icon: const Icon(Icons.arrow_back, color: Color(0xff03396c)),
+          icon: const Icon(Icons.arrow_back, color: Color(0xff003298)),
           onPressed: () => Navigator.pop(context),
         ),
       ),
@@ -39,7 +39,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
                 style: TextStyle(
                   fontSize: 32,
                   fontWeight: FontWeight.bold,
-                  color: Color(0xff03396c),
+                  color: Color(0xff003298),
                 ),
               ),
               const SizedBox(height: 8),
@@ -161,7 +161,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
       height: 56,
       decoration: BoxDecoration(
         gradient: const LinearGradient(
-          colors: [Color(0xff03396c), Color(0xff0054FF)],
+          colors: [Color(0xff003298), Color(0xff0054FF)],
         ),
         borderRadius: BorderRadius.circular(15),
         boxShadow: [
